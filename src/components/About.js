@@ -29,7 +29,7 @@ function About() {
                 <h1>About me</h1>
                 <p>
                     I've always wanted to combine my love for advance technologies with my willing to help other guys in the tech world. <br />
-                    React JS | React Native | JavaScript | Next JS | Redux | React Query | Storybook
+                    React JS | React Query | JavaScript | Next JS | Redux | TypeScript | ExpressJS | NodeJS | MongoDB
                 </p>
             </div>
         </div>}

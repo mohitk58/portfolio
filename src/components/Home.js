@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import "../styles/home.css";
-import Typical from "react-typical";
+import { TypeAnimation } from "react-type-animation";
 import PacmanLoader from "react-spinners/PacmanLoader";
 import { Player } from "@lottiefiles/react-lottie-player";
 
@@ -37,23 +37,24 @@ function Home() {
               I am
               Mohit Kumar
               <br />a{" "}
-              <Typical
-                steps={[
-                  "Frontend Engineer",
+              <TypeAnimation
+                sequence={[
+                  "Senior Frontend Engineer",
                   1800,
-                  "JS Developer",
+                  "Full Stack Developer", 
                   1800,
                   "React Developer",
                   1800,
                 ]}
-                loop={Infinity}
                 wrapper="b"
+                speed={50}
+                repeat={Infinity}
                 className="typical"
               />
             </h1>
-            <h2> Frontend Engineer / React Developer</h2>
+            <h2> Senior Frontend Engineer / Full Stack Developer</h2>
             <a
-              href="https://drive.google.com/file/d/1IhW06rSruprOHnr9abhUQej6Tc0L10tC/view?usp=sharing"
+              href="https://drive.google.com/file/d/1bg2fdE0g2v1c86LrIEQpHlT5gVsXd0rp/view"
               className="btn"
               target="_blank"
               rel="noopener noreferrer"
