@@ -12,8 +12,9 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import useHover from "../hooks/useHover";
 import {
-  faInstagram,
   faGithub,
+  faHashnode,
+  faLinkedin,
 } from "@fortawesome/free-brands-svg-icons";
 
 function Sidebar() {
@@ -31,7 +32,12 @@ function Sidebar() {
         <img src={logo} alt="Mohit Kumar" className="Mohit Kumar" />
       </Link>
       <nav>
-        <NavLink to="/" className={location.pathname === '/' ? 'activeLink' : ''}>
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive ? "nav-link activeLink" : "nav-link"
+          }
+        >
           {flag1 ? (
             <span onMouseOut={onHover1}>HOME</span>
           ) : (
@@ -42,7 +48,12 @@ function Sidebar() {
             />
           )}
         </NavLink>
-        <NavLink to="/projects" className={location.pathname === '/projects' ? 'activeLink' : ''}>
+        <NavLink
+          to="/projects"
+          className={({ isActive }) =>
+            isActive ? "nav-link activeLink" : "nav-link"
+          }
+        >
           {flag2 ? (
             <span onMouseOut={onHover2}>PROJECTS</span>
           ) : (
@@ -53,7 +64,12 @@ function Sidebar() {
             />
           )}
         </NavLink>
-        <NavLink to="/about" className={location.pathname === '/about' ? 'activeLink' : ''}>
+        <NavLink
+          to="/about"
+          className={({ isActive }) =>
+            isActive ? "nav-link activeLink" : "nav-link"
+          }
+        >
           {flag3 ? (
             <span onMouseOut={onHover3}>ABOUT</span>
           ) : (
@@ -64,7 +80,12 @@ function Sidebar() {
             />
           )}
         </NavLink>
-        <NavLink to="/contact" className={location.pathname === '/contact' ? 'activeLink' : ''}>
+        <NavLink
+          to="/contact"
+          className={({ isActive }) =>
+            isActive ? "nav-link activeLink" : "nav-link"
+          }
+        >
           {flag4 ? (
             <span onMouseOut={onHover4}>CONTACT</span>
           ) : (
@@ -75,7 +96,12 @@ function Sidebar() {
             />
           )}
         </NavLink>
-        <NavLink to="/timeline" className={location.pathname === '/timeline' ? 'activeLink' : ''}>
+        <NavLink
+          to="/timeline"
+          className={({ isActive }) =>
+            isActive ? "nav-link activeLink" : "nav-link"
+          }
+        >
           {flag6 ? (
             <span onMouseOut={onHover6}>TIMELINE</span>
           ) : (
@@ -90,7 +116,7 @@ function Sidebar() {
       <ul>
         <li>
           <a
-            href="https://github.com/Mohit58"
+            href="https://github.com/mohitk58"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -99,11 +125,20 @@ function Sidebar() {
         </li>
         <li>
           <a
-            href="https://www.instagram.com/mohitpal321/?next=%2F"
+            href="https://hashnode.com/@KumMoh"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <FontAwesomeIcon icon={faInstagram} />
+            <FontAwesomeIcon icon={faHashnode} />
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/mohit58/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FontAwesomeIcon icon={faLinkedin} />
           </a>
         </li>
       </ul>
